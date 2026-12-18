@@ -84,8 +84,26 @@ console.log(
   "color: #f97316; font-size: 14px; font-weight: bold;"
 );
 
+const initExperienceEntries = () => {
+  const section = document.querySelector("#work-experience");
+  if (!section) return;
+
+  section.addEventListener("click", (event) => {
+    const button = event.target.closest(".experience-toggle");
+    if (!button || !section.contains(button)) return;
+
+    const entry = button.closest(".experience-entry");
+    if (!entry) return;
+
+    const expanded = button.getAttribute("aria-expanded") === "true";
+    button.setAttribute("aria-expanded", String(!expanded));
+    entry.classList.toggle("is-collapsed", expanded);
+  });
+};
+
 document.addEventListener("DOMContentLoaded", () => {
   initThemeToggle();
+  initExperienceEntries();
 
   const copyButtons = document.querySelectorAll("[data-copy-email]");
 

@@ -533,6 +533,80 @@
     line-height: 1.2;
   }
 
+  .experience-entry > .entry-title {
+    display: flex;
+  }
+
+  .experience-toggle {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.9rem;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .experience-toggle-label {
+    min-width: 0;
+    text-wrap: balance;
+  }
+
+  .experience-toggle:hover .experience-toggle-label {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.16em;
+  }
+
+  .experience-toggle-icon {
+    position: relative;
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 0.08em;
+    color: var(--color-hrh-white);
+  }
+
+  .experience-toggle-icon::before,
+  .experience-toggle-icon::after {
+    content: "";
+    position: absolute;
+    background: currentColor;
+  }
+
+  .experience-toggle-icon::before {
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 2px;
+    transform: translateY(-50%);
+  }
+
+  .experience-toggle-icon::after {
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    transform: translateX(-50%);
+  }
+
+  .experience-entry:not(.is-collapsed) .experience-toggle-icon::after {
+    display: none;
+  }
+
+  /* Screen only. Print rules below force every description open. */
+  .experience-entry.is-collapsed .experience-details {
+    display: none;
+  }
+
   .company-highlight {
     color: var(--color-hrh-white);
     font-weight: 560;
@@ -805,6 +879,18 @@
     align-items: center;
     min-height: 44px;
   }
+
+  .experience-toggle {
+    min-height: 44px;
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+  }
+
+  .experience-toggle-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-top: 0.02em;
+  }
 }
 
 @media print {
@@ -1026,5 +1112,34 @@
   h1.eyebrow-title {
     break-after: avoid;
     page-break-after: avoid;
+  }
+
+  .experience-toggle {
+    display: block;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+    text-align: left;
+    text-decoration: none;
+  }
+
+  .experience-toggle-label {
+    text-decoration: none;
+  }
+
+  .experience-toggle-icon {
+    display: none !important;
+  }
+
+  /* Collapsed on screen; every role description stays in the PDF. */
+  .experience-entry.is-collapsed .experience-details,
+  .experience-details {
+    display: block !important;
   }
 }

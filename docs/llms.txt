@@ -8,7 +8,7 @@ Jorge Froilan Gimenez Perez is a 27-year-old Software Engineer focused on backen
 - LinkedIn: https://www.linkedin.com/in/jfgp
 - CV PDF: https://gimenezp.dev/assets/JorgeFroilanGimenezPerez_CV.pdf
 
-He designs and builds production systems end to end, from architecture through delivery, with backend services and infrastructure at the center. Over more than 7 years that has included distributed systems, data pipelines, Kubernetes and cloud platforms, and AI in production: internal AI agents and MCP tooling, knowledge bases and retrieval systems (RAG) sold to thousands of companies in South Korea, generative AI systems, and an LLM chatbot.
+He designs and builds production systems end to end, from architecture through delivery, with backend services and infrastructure at the center. Over more than 7 years that has included distributed systems, data pipelines, Kubernetes and cloud platforms, internal AI agents and MCP tooling, knowledge bases and retrieval systems (RAG) sold to thousands of companies in South Korea, and generative AI systems.
 
 ## Site
 
@@ -23,16 +23,10 @@ He designs and builds production systems end to end, from architecture through d
 - [Contact, location, residence](https://gimenezp.dev/#general): jorge@gimenezp.dev; Madrid, Spain; Spanish nationality; Korean F6 visa (no sponsorship required)
 - [About](https://gimenezp.dev/#aboutme): short biography
 - [Skills](https://gimenezp.dev/#skills): backend, cloud, data, AI, languages, and frontend
-- [Currently learning](https://gimenezp.dev/#currently-learning): screen-only section, omitted from print
 - [Work experience](https://gimenezp.dev/#work-experience): roles listed below
+- [Currently learning](https://gimenezp.dev/#currently-learning): screen-only section, omitted from print
 - [Academic background](https://gimenezp.dev/#academic-background): Korea University exchange and UAB computer engineering
 - [Language skills](https://gimenezp.dev/#language-skills): Spanish, English, and Korean
-
-## Currently learning
-
-- [Latency](https://www.manning.com/books/latency) by Pekka Enberg
-- [Systems Performance: Enterprise and the Cloud, 2nd Edition](https://www.brendangregg.com/systems-performance-2nd-edition-book.html) by Brendan Gregg
-- [Computer, Enhance!](https://www.computerenhance.com) by Casey Muratori
 
 ## Work experience
 
@@ -44,6 +38,12 @@ He designs and builds production systems end to end, from architecture through d
 - Fullstack Software Engineer at ASDT Systems EU — January 2020 to January 2023 — Manresa, Spain and remote. Architected a scalable real-time drone detection and neutralization web platform with optimized data models and WebSocket servers, and moved legacy applications onto web architectures. Stack: TypeScript, Node.js, React, MongoDB, Go. https://gimenezp.dev/#work-experience-asdt
 - R&D Solutions Engineer at The Forest Next — January 2019 to January 2020 — Terrassa, Spain. Machine learning for anomaly detection and predictive maintenance on automotive production lines, collaborative robotics (Universal Robots), and a mobile workforce management application. Stack: Python, Matlab, Flutter, SQL. https://gimenezp.dev/#work-experience-theforest
 - Junior Data Analyst at PocketBI Cloud — January 2018 to January 2019 — Barcelona, Spain. Enterprise dashboards in Tableau, Qlik, and PowerBI, plus Python ETL from SQL, NoSQL, and raw sources. Stack: SQL, Python, PowerBI, Tableau. https://gimenezp.dev/#work-experience-pocketbi
+
+## Currently learning
+
+- [Latency](https://www.manning.com/books/latency) by Pekka Enberg
+- [Systems Performance: Enterprise and the Cloud, 2nd Edition](https://www.brendangregg.com/systems-performance-2nd-edition-book.html) by Brendan Gregg
+- [Computer, Enhance!](https://www.computerenhance.com) by Casey Muratori
 
 ## Academic background
 
